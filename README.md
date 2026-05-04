@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # LANGCHAIN_BOT_PROJECT
 
 An intelligent multi-agent AI system built using LangChain, LangGraph, and vector databases.
@@ -52,3 +53,6 @@ python phase3.py
 * ChromaDB
 * HuggingFace Embeddings
 * Groq API
+=======
+# LANGCHAIN_BOTT_PROJECT
+>>>>>>> 119c28d7041839698de1b90f5f4f48bd37951fd4
